@@ -5,6 +5,32 @@ entries:
       catalog.cattle.io/certified: partner
       catalog.cattle.io/release-name: fujitsu-fep
     apiVersion: v2
+    appVersion: 8.1.1
+    created: "2026-07-15T07:35:08.119649256Z"
+    description: Helm Chart for Installation of Fujitsu Enterprise Postgres Operator
+    digest: 56c5cd4dc597b4ea4e2cbb67d3536176ef506c60a9eca96141a8483fc57cfd0e
+    icon: https://github.com/fujitsuaustraliasoftwaretechnology/partner-charts/tree/main-source/assets/logos/fujitsu-fep.png
+    keywords:
+    - postgres
+    - postgresql
+    - database
+    - sql
+    - Fujitsu
+    - fep
+    kubeVersion: '>=1.27-0'
+    maintainers:
+    - email: fj-dbaas-tec@dl.jp.fujitsu.com
+      name: Fujitsu
+      url: https://www.postgresql.fastware.com/
+    name: fujitsu-enterprise-postgres-operator
+    type: application
+    urls:
+    - https://fujitsu.github.io/fep-operator-helm-for-slebci/v1/fujitsu-enterprise-postgres-operator-5.1.1.tgz
+    version: 5.1.1
+  - annotations:
+      catalog.cattle.io/certified: partner
+      catalog.cattle.io/release-name: fujitsu-fep
+    apiVersion: v2
     appVersion: 8.1.0
     created: "2026-07-06T04:58:00.336492847Z"
     description: Helm Chart for Installation of Fujitsu Enterprise Postgres Operator
@@ -27,4 +53,4 @@ entries:
     urls:
     - https://fujitsu.github.io/fep-operator-helm-for-slebci/v1/fujitsu-enterprise-postgres-operator-5.1.0.tgz
     version: 5.1.0
-generated: "2026-07-06T04:58:00.335225149Z"
+generated: "2026-07-15T07:35:08.118371507Z"
