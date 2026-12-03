@@ -14,13 +14,15 @@ a.	Grant.  Subject to the terms of this Agreement and subject to your payment of
 
 b.	Additional Use.  In case expressly permitted under the Documentation, you may embed the whole or part of the Software into your software program in accordance with the terms and conditions described in the Documentation.
 
-c.	Restrictions on Use.  You shall not, and shall not permit any third party to: (i) use or copy the Licensed Materials except to the extent permitted in Sections 1(a) and 1(b); (ii) use or cause any person or corporation to use any part of the Software in any way to provide software as a service provider service, application service provider service, computing service, commercial timesharing service or other services of similar nature; (iii) modify any part of the Licensed Materials; (iv) market, sell, license, sublicense, distribute, publish, display, reproduce, rent, lease, loan, assign or otherwise transfer to a third party the Licensed Materials or any copy thereof, in whole or in part; or (v) disclose results of any benchmark tests of any Programs to any third party without Fujitsu's prior written approval.  You agree that, except to the extent permitted by law, you shall not, and shall not cause or permit any third party to, disassemble, decompile or reverse engineer of the Software or otherwise attempt to gain access to the source code to the Software, provided, however, that you may modify or reverseengineer the programs specified in the Software Release Notes of this product only to the extent permitted by the GNU LESSER GENERAL PUBLIC LICENCE applicable to the free software used with this product.  You agree that only Fujitsu Limited or its licensors shall have the right to maintain, enhance or otherwise modify the Licensed Materials.
+c.	Restrictions on Use.  You shall not, and shall not permit any third party to: (i) use or copy the Licensed Materials except to the extent permitted in Sections 1(a) and 1(b); (ii) use or cause any person or corporation to use any part of the Software in any way to provide software as a service provider service, application service provider service, computing service, commercial timesharing service or other services of similar nature; (iii) modify any part of the Licensed Materials; (iv) market, sell, license, sublicense, distribute, publish, display, reproduce, rent, lease, loan, assign or otherwise transfer to a third party the Licensed Materials or any copy thereof, in whole or in part; or (v) disclose results of any benchmark tests of any Programs to any third party without Fujitsu's prior written approval.  You agree that, except to the extent permitted by law, you shall not, and shall not cause or permit any third party to, disassemble, decompile or reverse engineer of the Software or otherwise attempt to gain access to the source code to the Software, provided, however, that you may modify or reverse engineer the programs specified in the Software Release Notes of this product only to the extent permitted by the GNU LESSER GENERAL PUBLIC LICENCE applicable to the free software used with this product.  You agree that only Fujitsu Limited or its licensors shall have the right to maintain, enhance or otherwise modify the Licensed Materials.  Notwithstanding above (iii), you may modify the sample scripts identified as such in the Documentation (“Sample Scripts”) contained in the Software, provided that such modification is made only in accordance with the procedures in the Documentation, and any use of such Sample Scripts for purposes other than with the Software is prohibited.  Any modification of the Sample Scripts shall be made at your own risk, and Fujitsu shall have no obligation to maintain or support any modified Sample Scripts and not liable for any issue or failure arising from or related to the modified Sample Scripts; Fujitsu and its licensors retain all rights in the Licensed Materials, and you shall be solely responsible for any third-party infringement or other claim arising from such modification.
 
 d.	Open Source Software.  The Software may also contain open source software components that are distributed under the GNU General Public License, the PostgreSQL License, the GNU LESSER GENERAL PUBLIC LICENSE Version 2.1, the GNU LESSER GENERAL PUBLIC LICENSE Version 3, the GNU LIBRARY GENERAL PUBLIC LICENSE Version 2 or any other open source or third party software license applicable to such open source software components (“Applicable Open Source Software License”).  You recognize and accept that the licensing of such open source software components is governed by the Applicable Open Source Software License as additional terms of this Agreement.  In the event of conflicts between the provisions of this Agreement and those of the Applicable Open Source Software License, those of the Applicable Open Source Software License shall prevail.  Notwithstanding anything herein to the contrary, THE OPEN SOURCE SOFTWARE COMPONENTS (EXCLUDING THE OPEN SOURCE SOFTWARE COMPONENT, WHICH IS DEFINED IN THE DOCUMENTATION AS SUBJECT TO LIMITED WARRANTY UNDER THIS AGREEMENT) ARE PROVIDED “AS IS” AND FUJITSU ASSUMES NO EXPRESS OR IMPLIED LIABILITY FOR SUCH OPEN SOURCE SOFTWARE COMPONENTS AND EXCLUDES ANY KIND OF WARRANTY FOR SUCH OPEN SOURCE SOFTWARE COMPONENTS, PARTICULARLY IN CONNECTION WITH MISSING SPECIFICATIONS, LACK OF FUNCTIONALITY, PROGRAMMING ERRORS OR ANY OTHER MALFUNCTIONS.
 
 2.	Support.
 
-Fujitsu or its authorized reseller will provide the Support to you during the License and Support Period, provided that you have the subscription license of Required Product in such License and Support Period.  The details of the Support are described in the Purchase Agreement or otherwise provided to you in writing by Fujitsu or its authorized reseller.
+Fujitsu or its authorized reseller will provide the Support to you during the License and Support Period, provided that you have the subscription license of Required Product in such License and Support Period.  The details of the Support shall be governed by the Fujitsu Enterprise Postgres Support Terms and Conditions, the Support Guidebook, and other support-related documents separately provided or made available to you by Fujitsu or its authorized reseller (collectively, the “Support Documentation”).
+In the event of any conflict or inconsistency between this Agreement and the Support Documentation, the Support Documentation shall prevail solely with respect to the Support.
+Support is provided only when the Software is used in a prerequisite environment specified in the Documentation or the applicable Support Documentation.
 
 3.	Payment Term.
 
@@ -85,22 +87,13 @@ No. |Product Name|Product Number
 6|Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core Operator Bundle for Kubernetes|B23K0D1L1
 7|Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core Operator for Kubernetes|B23K0D1P1
 8|Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core Operator Bundle for Kubernetes|B23K0D1S1
-9|Fujitsu Enterprise Postgres for Kubernetes Operator/License Bundle for amd64|－
-10|Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core 15 Operator for Kubernetes|B23K0CWY1
-11|Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core 15 Operator Bundle for Kubernetes|B23K0CWZ1
-12|Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core 15 Operator for Kubernetes|B23K0CX91
-13|Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core 15 Operator Bundle for Kubernetes|B23K0CXA1
-14|FUJITSU Software Enterprise Postgres Advanced Edition Annual Subscription License per Core 14 Operator for Kubernetes|B23K0CT91
-15|FUJITSU Software Enterprise Postgres Advanced Edition Annual Subscription License per Core 14 Operator Bundle for Kubernetes|B23K0CTA1
-16|FUJITSU Software Enterprise Postgres Advanced Edition Annual Subscription License per Core 14 Operator for Kubernetes|B23K0CT21
-17|FUJITSU Software Enterprise Postgres Advanced Edition Annual Subscription License per Core 14 Operator Bundle for Kubernetes|B23K0CT01
 
 1.2. License and Support Period:
-License and Support Period is as defined in the Purchase Agreement, or , if it is not defined in the Purchase Agreement, twelve (12) months from the invoice date of this Licensed Material.
+License and Support Period is as defined in the Purchase Agreement, or, if it is not defined in the Purchase Agreement, twelve (12) months from the invoice date of this Licensed Material.  Subject to payment of applicable subscription fee, this License and Support Period shall be automatically and continuously extended for twelve (12) months under the same conditions or for the period specified in the Purchase Agreement, unless either party notifies in writing its intention not to renew at least one (1) month prior to the expiration date of then-current period.
 If you fail to make any payment by due date, Fujitsu or authorized reseller, at its sole discretion and without affecting the rights of Fujitsu under this Agreement, may cancel or suspend the license and Support.
 
 1.3. Required Product
-No. 1, 3, 5, 7, 10, 12, 14 and 16 in the table of Product Names in 1.1 Licensed Material require the following products.
+No. 1, 3, 5 and 7 in the table of Product Names in 1.1 Licensed Material require the following products.
 
 Product Name|Product Number
 Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core for Linux|B23HBADY0
@@ -109,18 +102,6 @@ Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Cor
 Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core (eDelivery) for Linux|B23K0CZF1
 Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core (eDelivery) for Linux|B23K0CZV1
 Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core (eDelivery) for Linux|B23K0D011
-Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core 15 for Linux|B23HB9G80
-
-Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core (eDelivery) 15 for Linux|B23KE0B68
-
-Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core (eDelivery) 15 for Linux|B23K0CWR1
-
-Fujitsu Enterprise Postgres Advanced Edition Annual Subscription License per Core 15 for Linux|B23K0CX51
-
-FUJITSU Software Enterprise Postgres Advanced Edition Annual Subscription License per Core 14 for Linux|B23HB9380
-FUJITSU Software Enterprise Postgres Advanced Edition Annual Subscription License per Core (eDelivery) 14 for Linux|B23KE0AK8
-FUJITSU Software Enterprise Postgres Advanced Edition Annual Subscription License per Core (eDelivery) 14 for Linux|B23K0CSP1
-FUJITSU Software Enterprise Postgres Advanced Edition Annual Subscription License per Core 14 for Linux|B23K0CSY1
 
 2. Additional Terms
 
@@ -153,12 +134,12 @@ a. The Software is installed in three (3) virtual servers allocated eight (8) Co
 b. The Software is installed in two (2) virtual servers allocated eight (8) Cores each summing to a total of sixteen (16) Cores.  The three (3) virtual servers resided on a single physical server with twenty-four (24) physical Cores installed.  In this case, you must be licensed for sixteen (16) Cores.
 
 2.11. Public Cloud deployment: You may install and use the Software on the Public Cloud (“Public Cloud Use”).  For Public Cloud Use, you must be licensed for the total number of Virtual Core allocated to the virtual servers in the Public Cloud where the Software is installed and used.  In case you use the Software on the “Supported Platform”  described in the User's Guide, Fujitsu will provide the Support to you during the License and Support Period, provided that you have fully paid the applicable subscription fee.
+If your third party cloud provider is not specified in the Documentation and Fujitsu has not otherwise announced support for it, Fujitsu may request, in event of a Support request, that you reproduce the problem on a supported cloud or physical server environment if they suspect the problem you are experiencing may be due to your cloud platform.
 
 2.12. If an upgraded version of the Software is released by Fujitsu, you may request Fujitsu for such upgraded version.  In this case, additional terms may be applied, if any.  For the avoidance of doubt, (i) such upgraded version shall be deemed as the Software in this Agreement, and, (ii) for the license count calculation counts the number re-calculated by the contents of Section 1 for the computer where all versions of the software are installed.
 
 2.13. If the Software is installed in “Non Production Environment” which is used for development, test or user acceptance testing only, one (1) license of the Software allows you to use the Software upto four (4) Cores, on the physical or virtual environment.
 
 2.14.  Notwithstanding anything herein to the contrary, you may, without your payment of the applicable annual fees, install and use the Software on a physical or virtual server and use Documentation, during thirty (30) days from the date of your first installation of the Software (“Free Trial Term”). In such Free Trial Term, Fujitsu and its authorized reseller shall have no obligation to provide the Support to you.  In addition, FUJITSU WILL NOT BE LIABLE TO YOU FOR ANY DAMAGES HOWEVER CAUSED AND (TO THE FULLEST EXTENT PERMITTED BY LAW) UNDER ANY THEORY OF LIABILITY (INCLUDING NEGLIGENCE) EVEN IF FUJITSU HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES, AND FUJITSU MAKES NO WARRANTIES, EXPRESS, IMPLIED, STATUTORY, OR OTHERWISE, WITH RESPECT TO THE LICENSED MATERIALS OR ANY OTHER ACCOMPANYING MATERIAL PROVIDED HEREUNDER.
-
-FUJITSU LIMITED　                                 DM)1/2024/444-02                                                 
+FUJITSU LIMITED　                                 DM)1/2024/444-03                                                 
 
